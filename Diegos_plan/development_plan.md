@@ -4,6 +4,7 @@
 
 This plan follows the subject requirements in implementation order. Mandatory phases come first. Optional bonuses are isolated so they cannot block the core project.
 
+hello
 ---
 
 ## 1. Delivery Map
