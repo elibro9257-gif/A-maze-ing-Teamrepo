@@ -16,10 +16,10 @@ $(VENV)/.installed:
 	touch $@
 
 run:
-	$(PY) Src/a_maze_ing.py $(CONFIG)
+	$(PY) src/a_maze_ing.py $(CONFIG)
 
 debug:
-	$(PY) -m pdb Src/a_maze_ing.py $(CONFIG)
+	$(PY) -m pdb src/a_maze_ing.py $(CONFIG)
 
 test:
 	$(PYTHON) -m unittest discover
